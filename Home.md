@@ -3,3 +3,5 @@ Welcome to the PowerOfTruth wiki!
 [Day 1: Planning](https://github.com/rayswilling/PowerOfTruth/wiki/Day-1:-Planning)
 
 [Day 2: Morning Stand-up](https://github.com/rayswilling/PowerOfTruth/wiki/Day-2:-Morning-Stand-up)
+
+[Day 3: Afternoon Retro](https://github.com/rayswilling/PowerOfTruth/wiki/Day-3:-Retro)
