@@ -10,7 +10,7 @@ Set up database to list news sources and their political bias
 Tests
 Lisa and Lucy
 Set up Circle CI
-New page
+New page - set up dashboard
 
 Would like to achieve - 
 Select a topic and see headlines from each news source on that topic.
