@@ -1,24 +1,37 @@
 Welcome to the PowerOfTruth wiki!
+# Week 1
 
-## Day 1
+## Monday
 
 [Planning](https://github.com/rayswilling/PowerOfTruth/wiki/Day-1:-Planning)
 
-## Day 2
+## Tuesday
 
 [Morning Stand-up](https://github.com/rayswilling/PowerOfTruth/wiki/Day-2:-Morning-Stand-up)
 
-## Day 3
+## Wednesday
 
 [Afternoon Retro](https://github.com/rayswilling/PowerOfTruth/wiki/Day-3:-Retro)
 
-## Day 4
+## Thursday
 
 [Morning Stand-up](https://github.com/rayswilling/PowerOfTruth/wiki/Day-4-morning-stand-up)
 
 [Afternoon Retro](https://github.com/rayswilling/PowerOfTruth/wiki/Day-4-retro)
 
-## Day 5
+## Friday
 [Morning Stand-up](https://github.com/rayswilling/PowerOfTruth/wiki/Day-5-morning-stand-up)
 
 [Afternoon Retro](https://github.com/rayswilling/PowerOfTruth/wiki/_new)
+
+# Week 2
+
+## Monday
+
+## Tuesday
+
+## Wednesday
+
+## Thursday
+
+## Friday
