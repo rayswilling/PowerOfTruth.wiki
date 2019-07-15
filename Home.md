@@ -9,6 +9,8 @@ Welcome to the PowerOfTruth wiki!
 
 [Morning Stand-up](https://github.com/rayswilling/PowerOfTruth/wiki/Day-2:-Morning-Stand-up)
 
+[Afternoon Stand-up](https://github.com/rayswilling/PowerOfTruth/wiki/Day-2:-Afternoon-Stand-up)
+
 ## Wednesday
 [Afternoon Stand-up](https://github.com/rayswilling/PowerOfTruth/wiki/Second-stand-up---Day-3)
 
