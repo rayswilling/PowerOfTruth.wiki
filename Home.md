@@ -1,11 +1,21 @@
 Welcome to the PowerOfTruth wiki!
 
-[Day 1: Planning](https://github.com/rayswilling/PowerOfTruth/wiki/Day-1:-Planning)
+## Day 1
 
-[Day 2: Morning Stand-up](https://github.com/rayswilling/PowerOfTruth/wiki/Day-2:-Morning-Stand-up)
+[Planning](https://github.com/rayswilling/PowerOfTruth/wiki/Day-1:-Planning)
 
-[Day 3: Afternoon Retro](https://github.com/rayswilling/PowerOfTruth/wiki/Day-3:-Retro)
+## Day 2
 
-[Day 4: Morning Stand-up](https://github.com/rayswilling/PowerOfTruth/wiki/Day-4-morning-stand-up)
+[Morning Stand-up](https://github.com/rayswilling/PowerOfTruth/wiki/Day-2:-Morning-Stand-up)
 
-[Day 5: Afternoon Retro](https://github.com/rayswilling/PowerOfTruth/wiki/_new)
+## Day 3
+
+[Afternoon Retro](https://github.com/rayswilling/PowerOfTruth/wiki/Day-3:-Retro)
+
+## Day 4
+
+[Morning Stand-up](https://github.com/rayswilling/PowerOfTruth/wiki/Day-4-morning-stand-up)
+
+## Day 5
+
+[Afternoon Retro](https://github.com/rayswilling/PowerOfTruth/wiki/_new)
