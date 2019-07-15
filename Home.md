@@ -16,6 +16,8 @@ Welcome to the PowerOfTruth wiki!
 
 [Morning Stand-up](https://github.com/rayswilling/PowerOfTruth/wiki/Day-4-morning-stand-up)
 
+[Afternoon Retro](https://github.com/rayswilling/PowerOfTruth/wiki/Day-4-retro)
+
 ## Day 5
 
 [Afternoon Retro](https://github.com/rayswilling/PowerOfTruth/wiki/_new)
