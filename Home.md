@@ -32,9 +32,13 @@ Welcome to the PowerOfTruth wiki!
 ## Monday
 
 ## Tuesday
+[Morning Stand-up](https://github.com/rayswilling/PowerOfTruth/wiki/Day-7-Morning-stand-up)
 
+[Afternoon Retro](https://github.com/rayswilling/PowerOfTruth/wiki/Day-7-afternoon-stand-up)
 ## Wednesday
+[Morning Stand-up](https://github.com/rayswilling/PowerOfTruth/wiki/Day-8-morning-retro)
 
+[Afternoon Retro](https://github.com/rayswilling/PowerOfTruth/wiki/Day-8-afternoon-stand-up)
 ## Thursday
 
 ## Friday
