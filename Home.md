@@ -30,6 +30,7 @@ Welcome to the PowerOfTruth wiki!
 # Week 2
 
 ## Monday
+[Morning Stand-up] (https://github.com/rayswilling/PowerOfTruth/wiki/Day-7:-Morning-Stand-Up)
 
 ## Tuesday
 [Morning Stand-up](https://github.com/rayswilling/PowerOfTruth/wiki/Day-7-Morning-stand-up)
