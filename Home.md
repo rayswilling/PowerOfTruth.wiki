@@ -41,5 +41,5 @@ Welcome to the PowerOfTruth wiki!
 
 [Afternoon Retro](https://github.com/rayswilling/PowerOfTruth/wiki/Day-8-afternoon-stand-up)
 ## Thursday
-
+[Morning Stand-up](https://github.com/rayswilling/PowerOfTruth/wiki/Day-9-morning-stand-up)
 ## Friday
