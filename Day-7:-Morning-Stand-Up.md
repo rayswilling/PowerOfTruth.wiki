@@ -17,7 +17,7 @@ From following the blog we have written quite a lot of code that isn’t used. B
 - Thumbing
 - Fake News API (Sam) 
  
-## What are our blockers?
+## What are our blockers?
 Testing 
 React Native 
 
